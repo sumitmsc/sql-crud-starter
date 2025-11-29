@@ -1,0 +1,1 @@
+INSERT INTO users (name,email) VALUES ('Asha','asha@example.com');

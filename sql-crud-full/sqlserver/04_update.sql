@@ -1,0 +1,1 @@
+UPDATE dbo.Users SET name='Asha V.' WHERE id=1;

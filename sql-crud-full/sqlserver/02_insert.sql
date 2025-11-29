@@ -1,0 +1,1 @@
+INSERT INTO dbo.Users (name,email) VALUES ('Asha','asha@example.com');
